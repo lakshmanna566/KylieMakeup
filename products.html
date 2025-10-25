@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products — Kylie Makeup Hub</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Kylie Makeup Hub</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container products-page">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <article class="product-card">
+        <img src="images/product-lipstick.svg" alt="Lipstick" />
+        <h3>Matte Lipstick</h3>
+        <p class="price">₹499</p>
+        <p class="desc">Creamy matte finish, rich pigment.</p>
+        <a class="btn small" href="#">Add to cart</a>
+      </article>
+
+      <article class="product-card">
+        <img src="images/product-blush.svg" alt="Blush" />
+        <h3>Velvet Blush</h3>
+        <p class="price">₹399</p>
+        <p class="desc">Buildable color, silky texture.</p>
+        <a class="btn small" href="#">Add to cart</a>
+      </article>
+
+      <article class="product-card">
+        <img src="images/product-eyeshadow.svg" alt="Eyeshadow" />
+        <h3>Glam Eyeshadow Palette</h3>
+        <p class="price">₹899</p>
+        <p class="desc">12 shades for every look.</p>
+        <a class="btn small" href="#">Add to cart</a>
+      </article>
+
+      <article class="product-card">
+        <img src="images/product-kit.svg" alt="Makeup kit" />
+        <h3>Starter Kit</h3>
+        <p class="price">₹1299</p>
+        <p class="desc">Everything you need to start.</p>
+        <a class="btn small" href="#">Add to cart</a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year2"></span> Kylie Makeup Hub — Made with ❤️</p>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year2').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kylie Makeup Hub</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Kylie Makeup Hub</h1>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <section class="hero-left">
+      <h2>Bold. Beautiful. You.</h2>
+      <p>Shop curated Kylie-inspired makeup — lipsticks, shadows, and more. Modern pink theme, responsive layout, ready for GitHub Pages.</p>
+      <a class="btn" href="products.html">Browse Products</a>
+    </section>
+    <aside class="hero-right">
+      <img src="images/hero-product.svg" alt="Makeup sample" />
+    </aside>
+  </main>
+
+  <section class="features container">
+    <div class="feature">
+      <img src="images/icon-quality.svg" alt="" />
+      <h3>High Quality</h3>
+      <p>Premium pigments and long-lasting wear.</p>
+    </div>
+    <div class="feature">
+      <img src="images/icon-fast.svg" alt="" />
+      <h3>Fast Shipping</h3>
+      <p>Quick delivery across India.</p>
+    </div>
+    <div class="feature">
+      <img src="images/icon-support.svg" alt="" />
+      <h3>24/7 Support</h3>
+      <p>We're here to help—always.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Kylie Makeup Hub — Made with ❤️</p>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
